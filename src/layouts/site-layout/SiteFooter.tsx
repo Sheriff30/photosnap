@@ -65,6 +65,9 @@ export const SiteFooter: FC = () => {
           </p>
         </div>
       </div>
+      <p lang="en" dir="ltr" className="px-6 pb-8 text-center text-sm text-white/60">
+        Made with love by Sherif Fouad
+      </p>
     </footer>
   );
 };
