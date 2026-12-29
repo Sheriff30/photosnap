@@ -1,0 +1,256 @@
+{
+  "nav": {
+    "home": "Home",
+    "stories": "Stories",
+    "features": "Features",
+    "pricing": "Pricing",
+    "main": "Main menu",
+    "footer": "Footer menu",
+    "menu": "Open the menu",
+    "close": "Close the menu",
+    "skip": "Skip to content",
+    "logo": "Photosnap, home",
+    "invite": "Get an invite",
+    "rights": "Copyright 2019. All Rights Reserved",
+    "demo": "A demo project",
+    "language": "العربية"
+  },
+  "account": {
+    "open": "Account of {{name}}",
+    "guest": "Account: not signed in",
+    "title": "Your account",
+    "hint": "Sign in to save the stories you like",
+    "signUp": "Create an account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "mine": "Saved stories",
+    "saved_one": "{{count}} saved story",
+    "saved_other": "{{count}} saved stories"
+  },
+  "home": {
+    "create": {
+      "title": "Create and share your photo stories.",
+      "text": "Photosnap is a platform for photographers and visual storytellers. We make it easy to share photos, tell stories and connect with others."
+    },
+    "beautiful": {
+      "title": "Beautiful stories\nevery time",
+      "text": "We provide design templates to ensure your stories look terrific. Easily add photos, text, embed maps and media from other networks. Then share your story with everyone."
+    },
+    "everyone": {
+      "title": "Designed for everyone",
+      "text": "Photosnap can help you create stories that resonate with your audience. Our tool is designed for photographers of all levels, brands, businesses you name it."
+    },
+    "view": "View the stories"
+  },
+  "feature": {
+    "title": "Features",
+    "text": "We make sure all of our features are designed to be loved by every aspiring and even professional photographers who wanted to share their stories.",
+    "responsive": {
+      "name": "100% Responsive",
+      "text": "No matter which the device you’re on, our site is fully responsive and stories look beautiful on any screen."
+    },
+    "noLimit": {
+      "name": "No Photo Upload Limit",
+      "text": "Our tool has no limits on uploads or bandwidth. Freely upload in bulk and share all of your stories in one go."
+    },
+    "embed": {
+      "name": "Available to Embed",
+      "text": "Embed Tweets, Facebook posts, Instagram media, Vimeo or YouTube videos, Google Maps, and more."
+    },
+    "domain": {
+      "name": "Custom Domain",
+      "text": "With Photosnap subscriptions you can host your stories on your own domain. You can also remove our branding!"
+    },
+    "exposure": {
+      "name": "Boost Your Exposure",
+      "text": "Users that viewed your story or gallery can easily get notified of new and featured stories with our built in mailing list."
+    },
+    "drag": {
+      "name": "Drag & Drop Image",
+      "text": "Easily drag and drop your image and get beautiful shots everytime. No over the top tooling to add friction to creating stories."
+    }
+  },
+  "beta": {
+    "title": "We’re in beta.\nGet your invite today!"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "text": "Create your stories, Photosnap is a platform for photographers and visual storytellers. It’s the simple way to create and share your photos.",
+    "billing": "Billing",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "perMonth": "per month",
+    "perYear": "per year",
+    "pick": "Pick plan",
+    "pickOne": "Pick {{name}}",
+    "compare": "Compare",
+    "features": "The features",
+    "yes": "Included",
+    "no": "Not included",
+    "basic": {
+      "name": "Basic",
+      "text": "Includes basic usage of our platform. Recommended for new and aspiring photographers."
+    },
+    "pro": {
+      "name": "Pro",
+      "text": "More advanced features available. Recommended for photography veterans and professionals."
+    },
+    "business": {
+      "name": "Business",
+      "text": "Additional features available such as more detailed metrics. Recommended for business owners."
+    },
+    "row": {
+      "posting": "Unlimited story posting",
+      "upload": "Unlimited photo upload",
+      "embedding": "Embedding custom content",
+      "metadata": "Customize metadata",
+      "metrics": "Advanced metrics",
+      "downloads": "Photo downloads",
+      "indexing": "Search engine indexing",
+      "analytics": "Custom analytics"
+    }
+  },
+  "story": {
+    "title": "Stories",
+    "featured": "Last month’s featured story",
+    "by": "by {{name}}",
+    "read": "Read story",
+    "readThe": "Read the story",
+    "next": "Next story",
+    "closer": "A closer look",
+    "detail": "Detail {{number}} of the photo",
+    "save": "Save story",
+    "saved": "Saved",
+    "signIn": "Sign in to save",
+    "failed": "We couldn’t save that. Check your connection and try again.",
+    "none": "We couldn’t find that story."
+  },
+  "saved": {
+    "title": "Saved stories",
+    "none": "Nothing saved yet. Open a story and press “Save story”.",
+    "failed": "We couldn’t load your stories.",
+    "retry": "Try again"
+  },
+  "invite": {
+    "title": "Get an invite",
+    "text": "We let people in a few at a time. Leave your name and we’ll keep your place in the line.",
+    "name": "Your name",
+    "namePlaceholder": "Alexei Ward",
+    "email": "Email address",
+    "plan": "Plan",
+    "submit": "Join the line",
+    "required": "Can’t be empty",
+    "badEmail": "Not an email address",
+    "tooLong": "Too long",
+    "failed": "We couldn’t add you. Check your connection and try again.",
+    "busy": "A lot of people are joining right now. Try again in an hour.",
+    "place": "Your place in the line",
+    "done": "You’re in line, {{name}}",
+    "doneText": "We’ve kept your place under {{email}}. This is a demo project, so no email will arrive.",
+    "stories": "Read stories meanwhile"
+  },
+  "stories": {
+    "mountains": {
+      "title": "The Mountains",
+      "by": "John Appleseed",
+      "place": "Himalayas, Nepal",
+      "text": "I waited four mornings for the cloud to drop below the summit. On the fifth it did, for eleven minutes, and the whole face turned from grey to gold."
+    },
+    "cityscapes": {
+      "title": "Sunset Cityscapes",
+      "by": "Benjamin Cruz",
+      "place": "Chicago, USA",
+      "text": "From the ninety-fourth floor the traffic goes quiet. I kept the shutter open just long enough for the first windows to light up while the sky still had color."
+    },
+    "18-days-voyage": {
+      "title": "18 Days Voyage",
+      "by": "Alexei Borodin",
+      "place": "Altai, Kazakhstan",
+      "text": "Eighteen days on foot, one bag, two lenses. This is the last evening. My friend walked ahead to find water, and the birds came back at the same moment."
+    },
+    "architecturals": {
+      "title": "Architecturals",
+      "by": "Samantha Brooke",
+      "place": "Copenhagen, Denmark",
+      "text": "I went looking for straight lines and found a building that refuses them. Stand right underneath and the fins close over you like a hand."
+    },
+    "world-tour": {
+      "title": "World Tour 2019",
+      "by": "Timothy Wagner",
+      "place": "Banff, Canada",
+      "text": "Nine countries in a year, and the picture I keep coming back to is the one I took by accident, turning round to pick up my hat."
+    },
+    "unforeseen-corners": {
+      "title": "Unforeseen Corners",
+      "by": "William Malcolm",
+      "place": "Zanzibar, Tanzania",
+      "text": "The road was closed, so we took the one along the shore. Nobody had told us about the tree. We stayed until the sun sat exactly behind its trunk."
+    },
+    "king-on-africa": {
+      "title": "King on Africa: Part II",
+      "by": "Tim Hillenburg",
+      "place": "Maasai Mara, Kenya",
+      "text": "He slept for most of the day, and so did we. At five he lifted his head, looked past the car as if it were a stone, and gave me one frame."
+    },
+    "trip-to-nowhere": {
+      "title": "The Trip to Nowhere",
+      "by": "Felicia Rourke",
+      "place": "Masuria, Poland",
+      "text": "No plan, a full tank and a paper map with the corner torn off. The lake was in the missing corner."
+    },
+    "rage-of-the-sea": {
+      "title": "Rage of The Sea",
+      "by": "Mohammed Abdul",
+      "place": "Nazaré, Portugal",
+      "text": "You hear this place before you see it. I lay flat on the sand with the camera in a plastic bag and let the last light do the rest."
+    },
+    "running-free": {
+      "title": "Running Free",
+      "by": "Michelle",
+      "place": "Camargue, France",
+      "text": "They came out of the dust all at once and split around me. I did not hear my own shutter. Black and white, because that is how I remember it."
+    },
+    "behind-the-waves": {
+      "title": "Behind the Waves",
+      "by": "Lamarr Wilson",
+      "place": "Oahu, Hawaii",
+      "text": "Shot from the water, a second before it closed. I lost a fin and kept the picture."
+    },
+    "calm-waters": {
+      "title": "Calm Waters",
+      "by": "Samantha Brooke",
+      "place": "Lake Garda, Italy",
+      "text": "The wind stops for a few minutes between day and night. The hills go red, the moon is already up, and nobody on the shore says a word."
+    },
+    "milky-way": {
+      "title": "The Milky Way",
+      "by": "Benjamin Cruz",
+      "place": "Atacama, Chile",
+      "text": "Twenty-five seconds, wide open, two hours from the nearest lamp. My eyes needed half an hour to believe it was real."
+    },
+    "dark-forest": {
+      "title": "Night at The Dark Forest",
+      "by": "Mohammed Abdul",
+      "place": "Yosemite, USA",
+      "text": "The snow threw back just enough starlight to draw the rock. The forest below stayed black, and something in it was awake."
+    },
+    "somwarpet": {
+      "title": "Somwarpet’s Beauty",
+      "by": "Michelle",
+      "place": "Somwarpet, India",
+      "text": "The growers cut these before sunrise, for the market in town. I had about six minutes and one very patient bee."
+    },
+    "land-of-dreams": {
+      "title": "Land of Dreams",
+      "by": "William Malcolm",
+      "place": "Jamnik, Slovenia",
+      "text": "A white tower on a white hill, in the blue half hour. I had seen a hundred pictures of it, and still walked up in the snow to take my own."
+    },
+    "moon-of-appalachia": {
+      "title": "Hazy full moon of Appalachia",
+      "by": "John Appleseed",
+      "place": "Appalachia, USA",
+      "text": "The dissected plateau area, while not actually made up of geological mountains, is popularly called \"mountains,\" especially in eastern Kentucky and West Virginia, and while the ridges are not high, the terrain is extremely rugged."
+    }
+  }
+}

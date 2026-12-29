@@ -1,0 +1,256 @@
+/*
+ * Photosnap's design tokens, from the Figma file's "Design System" pages, laid over the RSK kit's.
+ * Black, white, #DFDFDF silver, #F5F5F5 mist, and one gradient: #FFC593 peach, #BC7198 rose, #5A77FF blue
+ */
+:root,
+.light {
+  --canvas: #ffffff;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f5f5f5;
+  --overlay: rgb(0 0 0 / 0.5);
+  --fg: #000000;
+  --fg-muted: #666666;
+  --border: #dfdfdf;
+  --border-strong: #8c8c8c;
+  --danger: #c0262d;
+  --accent: #000000;
+  --accent-fg: #ffffff;
+  --accent-hover: #333333;
+  --ring: #5a77ff;
+}
+
+@theme inline {
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-silver: #dfdfdf;
+  --color-mist: #f5f5f5;
+  --color-peach: #ffc593;
+  --color-rose: #bc7198;
+  --color-blue: #5a77ff;
+}
+
+@theme {
+  --breakpoint-tablet: 48rem;
+  --breakpoint-desktop: 70rem;
+  --ease-shutter: cubic-bezier(0.7, 0, 0.15, 1);
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --shadow-menu: 0 1rem 3rem rgb(0 0 0 / 0.18);
+  --grid-template-columns-split: 495fr 273fr;
+  --grid-template-columns-split-flip: 273fr 495fr;
+  --grid-template-columns-split-wide: 610fr 830fr;
+  --grid-template-columns-split-wide-flip: 830fr 610fr;
+  --grid-template-columns-compare: 1fr repeat(3, 8.75rem);
+  --grid-template-columns-footer: 17.4375rem 1fr auto;
+  --grid-template-columns-story: minmax(0, 1fr) 20rem;
+}
+
+/* The column most sections sit in: 318, 689 and 1110 pixels on the three designs. */
+@utility column {
+  width: min(100% - 3.5625rem, 69.375rem);
+  margin-inline: auto;
+
+  @media (width >= 48rem) {
+    width: min(100% - 4.9375rem, 69.375rem);
+  }
+}
+
+/* The design system's text styles: size, weight, line height and tracking together. */
+@utility type-title {
+  font: 700 2rem/2.5rem var(--font-sans);
+  letter-spacing: 0.2083rem;
+  text-transform: uppercase;
+
+  @media (width >= 48rem) {
+    font-size: 2.5rem;
+    line-height: 3rem;
+    letter-spacing: 0.26rem;
+  }
+}
+/* A place in the line. */
+@utility type-count {
+  font: 700 8rem/9rem var(--font-sans);
+}
+@utility type-price {
+  font: 700 2.5rem/3rem var(--font-sans);
+  letter-spacing: 0.26rem;
+}
+@utility type-plan {
+  font: 700 1.5rem/1.5625rem var(--font-sans);
+}
+@utility type-name {
+  font: 700 1.125rem/1.5625rem var(--font-sans);
+}
+@utility type-body {
+  font: 400 0.9375rem/1.5625rem var(--font-sans);
+}
+@utility type-small {
+  font: 400 0.8125rem/1.0625rem var(--font-sans);
+}
+@utility type-link {
+  font: 700 0.75rem/1rem var(--font-sans);
+  letter-spacing: 0.125rem;
+  text-transform: uppercase;
+}
+@utility type-tiny {
+  font: 700 0.625rem/0.8125rem var(--font-sans);
+  letter-spacing: 0.1042rem;
+  text-transform: uppercase;
+}
+
+/* Arabic letters join, so tracking breaks them, and their marks need more room above and below. */
+[lang='ar'] [class*='type-'] {
+  letter-spacing: 0;
+}
+[lang='ar'] .type-title {
+  font-size: clamp(1.625rem, 4vw, 2.25rem);
+  line-height: 1.5;
+}
+[lang='ar'] :is(.type-body, .type-small) {
+  line-height: 1.8;
+}
+[lang='ar'] .type-link {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+@utility stop-peach {
+  stop-color: var(--color-peach);
+}
+@utility stop-rose {
+  stop-color: var(--color-rose);
+}
+@utility stop-blue {
+  stop-color: var(--color-blue);
+}
+/* The brand's gradient, across or up. */
+@utility light-across {
+  background: linear-gradient(90deg, var(--color-peach), var(--color-rose) 52%, var(--color-blue));
+
+  [dir='rtl'] & {
+    background: linear-gradient(270deg, var(--color-peach), var(--color-rose) 52%, var(--color-blue));
+  }
+}
+@utility light-up {
+  background: linear-gradient(0deg, var(--color-peach), var(--color-rose) 52%, var(--color-blue));
+}
+/* Dark enough at the foot of a photo for white words. */
+@utility foot-shade {
+  background: linear-gradient(rgb(0 0 0 / 0) 30%, rgb(0 0 0 / 0.66));
+}
+
+/* ---- Motion. Photos open like a shutter and develop: from grey to their own colors. ---- */
+
+@keyframes develop {
+  from {
+    filter: grayscale(1) contrast(0.7) brightness(1.5);
+    transform: scale(1.12);
+  }
+}
+@keyframes shutter {
+  from {
+    clip-path: inset(50% 0);
+  }
+}
+/* The page's first photo. */
+@utility develop {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: develop 2200ms var(--ease-out-soft) backwards;
+  }
+}
+@utility shutter {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: shutter 1100ms var(--ease-shutter) backwards;
+  }
+}
+/* A photo further down, as it is reached. The picture inside (`developing`) develops with it. */
+@utility open-up {
+  @media (prefers-reduced-motion: no-preference) {
+    clip-path: inset(50% 0);
+
+    &[data-seen] {
+      clip-path: inset(0);
+      transition: clip-path 1000ms var(--ease-shutter) calc(var(--step, 0) * 110ms);
+    }
+  }
+}
+@utility developing {
+  @media (prefers-reduced-motion: no-preference) {
+    filter: grayscale(1) contrast(0.7) brightness(1.4);
+
+    [data-seen] & {
+      filter: none;
+      transition: filter 1800ms ease-out calc(300ms + var(--step, 0) * 110ms);
+    }
+  }
+}
+@utility reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    opacity: 0;
+    transform: translateY(1.5rem);
+
+    &[data-seen] {
+      opacity: 1;
+      transform: none;
+      transition:
+        opacity 700ms ease-out calc(var(--step, 0) * 100ms),
+        transform 900ms var(--ease-out-soft) calc(var(--step, 0) * 100ms);
+    }
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+@utility rise-in {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: rise-in 800ms var(--ease-out-soft) calc(250ms + var(--step, 0) * 110ms) backwards;
+  }
+}
+@keyframes light-on {
+  from {
+    clip-path: inset(100% 0 0);
+  }
+}
+@utility light-on {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: light-on 900ms var(--ease-shutter) 500ms backwards;
+  }
+}
+@keyframes roll-price {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+}
+/* A price, when the billing changes. */
+@utility roll-price {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: roll-price 350ms var(--ease-out-soft);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@utility page-in {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: fade-in 350ms ease-out;
+  }
+}
+@utility veil {
+  &[data-state='open'] {
+    animation: fade-in 250ms ease-out;
+  }
+  &[data-state='closed'] {
+    animation: fade-out 180ms ease-in forwards;
+  }
+}
